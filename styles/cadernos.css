@@ -1,0 +1,680 @@
+/* Cadernos de Couro: gerado de estilo/caderno.css, tudo preso em .cadernos-couro */
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/Caveat-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/Caveat-700.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IM Fell English';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/IMFellEnglish-400i.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IM Fell English';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/IMFellEnglish-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IM Fell English SC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/IMFellEnglishSC-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'UnifrakturMaguntia';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/UnifrakturMaguntia-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Patrick Hand';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/PatrickHand-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face { font-family: 'Kalam'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/Kalam-400.woff2) format('woff2'); }
+@font-face { font-family: 'Dancing Script'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/DancingScript-400.woff2) format('woff2'); }
+@font-face { font-family: 'Reenie Beanie'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/ReenieBeanie-400.woff2) format('woff2'); }
+@font-face { font-family: 'Homemade Apple'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/HomemadeApple-400.woff2) format('woff2'); }
+@font-face { font-family: 'La Belle Aurore'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/LaBelleAurore-400.woff2) format('woff2'); }
+
+.cadernos-couro {
+  --tinta: #3a2213;
+  --tinta-clara: #5c3b22;
+  --vermelho: #8b1e12;
+  --lapis: #57534d;
+  
+  --letra: 'Caveat';
+  --tam: 15pt;
+  --entrelinha: 1.04;
+}
+.cadernos-couro * { box-sizing: border-box; }
+.cadernos-couro .pagina { margin: 0 auto 8mm; box-shadow: 0 4px 18px rgba(0, 0, 0, .6); }
+.cadernos-couro .pagina.estourou { outline: 4px solid #e00; }
+.cadernos-couro .pagina {
+  width: 148mm;
+  height: 210mm;
+  position: relative;
+  overflow: hidden;
+  break-after: page;
+}
+.cadernos-couro .papel {
+  --cha: 0; --cha-x: 70%; --cha-y: 20%;
+  --g1x: 20%; --g1y: 80%; --g2x: 85%; --g2y: 60%; --gord: .8;
+  --mx: 0px; --my: 0px;
+  color: var(--tinta);
+  font-family: var(--letra), cursive;
+  font-size: var(--tam);
+  line-height: var(--entrelinha);
+  padding: 12mm 10mm 9mm 13mm;
+  display: flex;
+  flex-direction: column;
+  background:
+    
+    radial-gradient(ellipse 72% 68% at 50% 50%, transparent 62%, rgba(100, 58, 20, .2) 84%, rgba(70, 38, 12, .5) 100%),
+    
+    radial-gradient(circle at var(--cha-x) var(--cha-y), transparent 10.8mm, rgba(120, 68, 22, calc(.24 * var(--cha))) 11.4mm, rgba(120, 68, 22, calc(.08 * var(--cha))) 12.4mm, transparent 13mm),
+    radial-gradient(circle at var(--cha-x) var(--cha-y), rgba(140, 90, 35, calc(.07 * var(--cha))) 0 11mm, transparent 11.4mm),
+    
+    radial-gradient(ellipse 11mm 8mm at var(--g1x) var(--g1y), rgba(165, 120, 50, calc(.22 * var(--gord))), transparent 100%),
+    radial-gradient(ellipse 6mm 7mm at var(--g2x) var(--g2y), rgba(165, 120, 50, calc(.17 * var(--gord))), transparent 100%),
+    
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='1600'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='4' seed='7'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .25  0 0 0 0 .08  1.3 0 0 0 -.55'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>"),
+    
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .18  0 0 0 0 .06  .6 0 0 0 -.18'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>"),
+    #e3cea1;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 0, var(--mx) var(--my), 0 0, 0 0;
+}
+.cadernos-couro .papel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 3mm rgba(80, 45, 15, .5);
+  pointer-events: none;
+}
+.cadernos-couro .cabeca {
+  font-family: 'IM Fell English', serif;
+  font-style: italic;
+  font-size: 10pt;
+  line-height: 1;
+  color: var(--tinta-clara);
+  text-align: right;
+  letter-spacing: .04em;
+}
+.cadernos-couro h1 {
+  font-family: var(--letra-titulo, 'IM Fell English'), serif;
+  font-weight: normal;
+  color: var(--cor-titulo, var(--vermelho));
+  font-size: 23pt;
+  line-height: 1.05;
+  margin: 1mm 0 1.5mm;
+}
+.cadernos-couro .capitular {
+  font-family: 'UnifrakturMaguntia', serif;
+  font-size: 1.75em;
+  line-height: .7;
+  vertical-align: -.1em;
+  margin-right: .03em;
+}
+.cadernos-couro .rende {
+  margin: 0 0 2mm;
+  font-size: .82em;
+  color: var(--tinta-clara);
+}
+.cadernos-couro .miolo { flex: 1; min-height: 0; display: flex; gap: 4mm; }
+.cadernos-couro .corpo { flex: 1; min-width: 0; overflow: hidden; }
+.cadernos-couro .corpo > :first-child { margin-top: 0; }
+.cadernos-couro .corpo p { margin: 0 0 1.6mm; }
+.cadernos-couro .corpo h2 {
+  font-family: var(--letra-titulo, 'IM Fell English'), serif;
+  font-style: italic;
+  font-weight: normal;
+  color: var(--cor-titulo, var(--vermelho));
+  font-size: 14pt;
+  line-height: 1.1;
+  margin: 2.5mm 0 1mm;
+}
+.cadernos-couro .corpo ul,
+.cadernos-couro .corpo ol { list-style: none; margin: 0 0 1.5mm; padding-left: 5mm; }
+.cadernos-couro .corpo li { position: relative; margin-bottom: .4mm; }
+.cadernos-couro .corpo ul li::before { content: '~'; position: absolute; left: -4.5mm; color: var(--cor-titulo, var(--vermelho)); }
+.cadernos-couro .corpo ol { counter-reset: passo; }
+.cadernos-couro .corpo ol li { counter-increment: passo; }
+.cadernos-couro .corpo ol li::before {
+  content: counter(passo) '.';
+  position: absolute;
+  left: -5mm;
+  color: var(--cor-titulo, var(--vermelho));
+  font-family: 'IM Fell English', serif;
+  font-size: .8em;
+  line-height: 1.6;
+}
+.cadernos-couro .corpo strong { font-weight: 700; }
+.cadernos-couro .corpo em { color: var(--tinta-clara); }
+.cadernos-couro .margem {
+  width: 31mm;
+  flex: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 4mm;
+  padding: 2mm 1mm 2.5mm 0;
+}
+.cadernos-couro .rabisco {
+  font-size: .78em;
+  line-height: 1.05;
+  color: #4a2814;
+  transform: rotate(-3deg);
+}
+.cadernos-couro .rabisco:nth-child(even) { transform: rotate(2deg); }
+.cadernos-couro .mesa {
+  font-family: 'Patrick Hand', sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.15;
+  color: var(--lapis);
+  border-left: 1px solid rgba(87, 83, 77, .45);
+  padding-left: 1.6mm;
+}
+.cadernos-couro .desenho {
+  color: var(--tinta);
+  opacity: .82;
+  margin-top: auto;
+  align-self: center;
+  flex: none;
+}
+.cadernos-couro .desenho.trigo { width: 12mm; height: 36mm; }
+.cadernos-couro .desenho.colher { width: 8mm; height: 32mm; transform: rotate(14deg); }
+.cadernos-couro .desenho.cabra { width: 30mm; height: 22mm; }
+.cadernos-couro .desenho.tacho { width: 26mm; height: 19mm; }
+.cadernos-couro .desenho.peixe { width: 28mm; height: 19mm; }
+.cadernos-couro .desenho.pimenta { width: 9mm; height: 18mm; transform: rotate(-20deg); }
+.cadernos-couro .borrao { position: absolute; width: 9mm; height: 7mm; color: var(--tinta); opacity: .8; }
+.cadernos-couro .capa {
+  background:
+    radial-gradient(ellipse 78% 74% at 52% 50%, transparent 55%, rgba(18, 8, 3, .6) 100%),
+    radial-gradient(circle at 100% 0, rgba(185, 135, 85, .38), transparent 13mm),
+    radial-gradient(circle at 100% 100%, rgba(185, 135, 85, .32), transparent 11mm),
+    radial-gradient(circle at 0 100%, rgba(185, 135, 85, .2), transparent 9mm),
+    radial-gradient(ellipse 30mm 12mm at 38% 80%, rgba(22, 10, 4, .35), transparent),
+    radial-gradient(ellipse 22mm 5mm at 64% 27%, rgba(175, 125, 80, .16), transparent),
+    linear-gradient(90deg, rgba(0, 0, 0, .5) 0, rgba(0, 0, 0, .18) 9mm, rgba(255, 215, 165, .1) 10mm, rgba(0, 0, 0, .2) 11mm, transparent 12.5mm),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='800'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .12  0 0 0 0 .06  0 0 0 0 .02  1.2 0 0 0 -.35'/></filter><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='3'/><feColorMatrix values='0 0 0 0 .1  0 0 0 0 .05  0 0 0 0 .02  2.2 0 0 0 -.85'/></filter><rect width='100%' height='100%' filter='url(%23m)'/><rect width='100%' height='100%' filter='url(%23g)'/></svg>"),
+    var(--couro, #643f24);
+}
+.cadernos-couro .capa::before {
+  content: '';
+  position: absolute;
+  inset: 7mm 7mm 7mm 16mm;
+  border: 1.4px dashed rgba(222, 188, 132, .62);
+  border-radius: 2mm;
+  box-shadow: 0 0 0 1.4mm rgba(0, 0, 0, .13), inset 0 0 0 1.4mm rgba(0, 0, 0, .13);
+}
+.cadernos-couro .moldura {
+  position: absolute;
+  top: 40mm;
+  left: 30mm;
+  right: 18mm;
+  text-align: center;
+  padding: 7mm 3mm 6mm;
+  border: 4px double rgba(28, 14, 5, .55);
+  box-shadow: 0 1px 0 rgba(255, 210, 160, .14), inset 0 1px 0 rgba(255, 210, 160, .1);
+}
+.cadernos-couro .titulo-capa,
+.cadernos-couro .subtitulo-capa,
+.cadernos-couro .marca {
+  color: #3b2312;
+  text-shadow: 0 1px 0 rgba(255, 205, 150, .24), 0 -1px 1px rgba(0, 0, 0, .65);
+}
+.cadernos-couro .titulo-capa { font-family: 'IM Fell English SC', serif; font-size: 25pt; line-height: 1.1; }
+.cadernos-couro .subtitulo-capa { font-family: 'IM Fell English', serif; font-style: italic; font-size: 13pt; margin-top: 3mm; }
+.cadernos-couro .marca {
+  position: absolute;
+  bottom: 20mm;
+  left: 30mm;
+  right: 18mm;
+  text-align: center;
+  font-family: 'IM Fell English SC', serif;
+  font-size: 11pt;
+  letter-spacing: .3em;
+}
+.cadernos-couro .tira {
+  position: absolute;
+  right: 0;
+  top: 104mm;
+  width: 46mm;
+  height: 15mm;
+  border-radius: 3mm 0 0 3mm;
+  background: linear-gradient(color-mix(in srgb, var(--couro, #643f24) 78%, black), color-mix(in srgb, var(--couro, #643f24) 58%, black) 55%, color-mix(in srgb, var(--couro, #643f24) 45%, black));
+  box-shadow: 0 2.5px 5px rgba(0, 0, 0, .6), inset 0 1px 0 rgba(255, 210, 160, .16);
+}
+.cadernos-couro .tira::before {
+  content: '';
+  position: absolute;
+  inset: 2mm 0 2mm 2mm;
+  border: 1.2px dashed rgba(222, 188, 132, .5);
+  border-right: none;
+  border-radius: 2mm 0 0 2mm;
+}
+.cadernos-couro .botao {
+  position: absolute;
+  left: 4mm;
+  top: 2.5mm;
+  width: 10mm;
+  height: 10mm;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #eadcbf, #b9a077 55%, #6c5737);
+  box-shadow: 0 1.5px 3px rgba(0, 0, 0, .6);
+}
+.cadernos-couro .botao::before,
+.cadernos-couro .botao::after {
+  content: '';
+  position: absolute;
+  top: 4.2mm;
+  width: 1.3mm;
+  height: 1.3mm;
+  border-radius: 50%;
+  background: #3b2a18;
+}
+.cadernos-couro .botao::before { left: 2.8mm; }
+.cadernos-couro .botao::after { right: 2.8mm; }
+.cadernos-couro .cordao {
+  position: absolute;
+  right: 33mm;
+  top: 113mm;
+  width: 10mm;
+  height: 22mm;
+  fill: none;
+  stroke: #2e1a0c;
+  stroke-width: 3;
+  stroke-linecap: round;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .6));
+}
+.cadernos-couro .pagina.mesa h1,
+.cadernos-couro .pagina.mesa .corpo { font-family: 'Patrick Hand', sans-serif; color: var(--lapis); }
+.cadernos-couro .pagina.mesa h1 { font-size: 18pt; }
+.cadernos-couro .pagina.mesa .capitular { font-family: inherit; font-size: 1em; vertical-align: 0; }
+.cadernos-couro .pagina.mesa .corpo { font-size: 10.5pt; line-height: 1.25; }
+.cadernos-couro .pagina.mesa .corpo h2 { font-family: 'Patrick Hand', sans-serif; font-style: normal; color: var(--lapis); font-size: 11.5pt; text-decoration: underline; }
+.cadernos-couro .pagina.mesa .corpo ul li::before,
+.cadernos-couro .pagina.mesa .corpo ol li::before { color: var(--lapis); font-family: inherit; }
+.cadernos-couro .corpo table { border-collapse: collapse; width: 100%; margin: 0 0 1.5mm; font-size: .95em; }
+.cadernos-couro .corpo th,
+.cadernos-couro .corpo td { text-align: left; vertical-align: top; padding: .4mm 1.5mm .4mm 0; border-bottom: 1px solid rgba(87, 83, 77, .3); }
+.cadernos-couro .corpo th { font-weight: normal; text-decoration: underline; }
+.cadernos-couro .corpo blockquote {
+  margin: 0 0 2mm;
+  padding-left: 3mm;
+  border-left: 1.2px solid var(--vermelho);
+  font-size: 1.04em;
+}
+.cadernos-couro .corpo blockquote p { margin: 0; }
+.cadernos-couro .corpo del,
+.cadernos-couro .margem del {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.6px;
+  text-decoration-color: rgba(50, 28, 12, .85);
+  opacity: .7;
+}
+.cadernos-couro .corpo ins,
+.cadernos-couro .margem ins {
+  text-decoration: none;
+  display: inline-block;
+  color: #7a2c14;
+  font-size: .92em;
+  transform: rotate(-3deg) translateY(-.25em);
+}
+.cadernos-couro .corpo mark,
+.cadernos-couro .margem mark {
+  background: none;
+  color: inherit;
+  padding: 0 .18em;
+  border: 1.3px solid rgba(139, 30, 18, .8);
+  border-radius: 50% 45% 55% 48%;
+  display: inline-block;
+  line-height: 1;
+  transform: rotate(-2deg);
+}
+.cadernos-couro .corpo small {
+  display: block;
+  font-size: .8em;
+  line-height: 1.05;
+  color: #6b2a14;
+  margin: .3mm 0 .6mm 3mm;
+  transform: rotate(-1.2deg);
+}
+.cadernos-couro .digital { position: absolute; width: 11mm; height: 14mm; color: #5a3517; opacity: .28; pointer-events: none; }
+.cadernos-couro .digital.vermelha { color: #9a2a12; opacity: .35; }
+.cadernos-couro .teste-pena { position: absolute; width: 26mm; height: 5mm; color: var(--tinta); opacity: .6; pointer-events: none; }
+.cadernos-couro .queimado { position: absolute; width: 34mm; height: 34mm; pointer-events: none; }
+.cadernos-couro .queimado.canto-0 { top: 0; left: 0; background: radial-gradient(circle at 0 0, rgba(35, 16, 4, .9) 0 3mm, rgba(90, 48, 14, .55) 6mm, rgba(130, 80, 30, .2) 11mm, transparent 17mm); }
+.cadernos-couro .queimado.canto-1 { top: 0; right: 0; background: radial-gradient(circle at 100% 0, rgba(35, 16, 4, .9) 0 3mm, rgba(90, 48, 14, .55) 6mm, rgba(130, 80, 30, .2) 11mm, transparent 17mm); }
+.cadernos-couro .queimado.canto-2 { bottom: 0; right: 0; background: radial-gradient(circle at 100% 100%, rgba(35, 16, 4, .9) 0 3mm, rgba(90, 48, 14, .55) 6mm, rgba(130, 80, 30, .2) 11mm, transparent 17mm); }
+.cadernos-couro .queimado.canto-3 { bottom: 0; left: 0; background: radial-gradient(circle at 0 100%, rgba(35, 16, 4, .9) 0 3mm, rgba(90, 48, 14, .55) 6mm, rgba(130, 80, 30, .2) 11mm, transparent 17mm); }
+.cadernos-couro .livro-raiz {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(ellipse at 50% 45%, #4a3322 0, #2a1c12 70%, #1a110a 100%);
+    user-select: none;
+  }
+.cadernos-couro .livro-raiz > .pagina { display: none; }
+.cadernos-couro .mesa-livro { display: flex; flex-direction: column; align-items: center; gap: 6mm; }
+.cadernos-couro .livro-aberto {
+    position: relative;
+    width: 296mm;
+    height: 210mm;
+    perspective: 3400px;
+    transition: transform 1.2s cubic-bezier(.45, .05, .3, 1);
+  }
+.cadernos-couro .livro-aberto.fechado-frente { transform: translateX(-74mm); }
+.cadernos-couro .livro-aberto.fechado-tras { transform: translateX(74mm); }
+.cadernos-couro .livro-aberto::before {
+    content: '';
+    position: absolute;
+    inset: -4mm -5mm;
+    border-radius: 3mm;
+    --c1: color-mix(in srgb, var(--couro, #643f24) 58%, black);
+    --c2: color-mix(in srgb, var(--couro, #643f24) 74%, black);
+    background: linear-gradient(90deg, var(--c1), var(--c2) 48%, color-mix(in srgb, var(--couro, #643f24) 42%, black) 50%, var(--c2) 52%, var(--c1));
+    box-shadow: 0 14px 40px rgba(0, 0, 0, .7);
+    transition: opacity .5s;
+  }
+.cadernos-couro .livro-aberto::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc(50% - 16mm);
+    width: 32mm;
+    z-index: 3;
+    pointer-events: none;
+    background: linear-gradient(90deg, transparent, rgba(40, 20, 5, .14) 35%, rgba(40, 20, 5, .38) 50%, rgba(40, 20, 5, .14) 65%, transparent);
+    transition: opacity .5s;
+  }
+.cadernos-couro .livro-aberto.fechado-frente::before,
+.cadernos-couro .livro-aberto.fechado-tras::before,
+.cadernos-couro .livro-aberto.fechado-frente::after,
+.cadernos-couro .livro-aberto.fechado-tras::after { opacity: 0; }
+.cadernos-couro .lado { position: absolute; top: 0; width: 148mm; height: 210mm; cursor: pointer; }
+.cadernos-couro .lado.esq { left: 0; }
+.cadernos-couro .lado.dir { left: 148mm; }
+.cadernos-couro .lado:not(:empty) { box-shadow: 0 6px 18px rgba(0, 0, 0, .45); }
+.cadernos-couro .lado.esq:not(:empty) { box-shadow: -1px 1px 0 #d6c093, -2px 2px 0 #c4ab7c, -3px 3px 0 #d6c093, -4px 4px 0 #b99f6f, 0 6px 18px rgba(0, 0, 0, .45); }
+.cadernos-couro .lado.dir:not(:empty) { box-shadow: 1px 1px 0 #d6c093, 2px 2px 0 #c4ab7c, 3px 3px 0 #d6c093, 4px 4px 0 #b99f6f, 0 6px 18px rgba(0, 0, 0, .45); }
+.cadernos-couro .lado > .pagina,
+.cadernos-couro .face > .pagina { margin: 0; box-shadow: none; }
+.cadernos-couro .lado > .pagina.papel,
+.cadernos-couro .face > .pagina.papel { display: flex; }
+.cadernos-couro .lado > .pagina.capa,
+.cadernos-couro .face > .pagina.capa { display: block; }
+.cadernos-couro .folha-virando { position: absolute; top: 0; width: 148mm; height: 210mm; z-index: 5; transform-style: preserve-3d; }
+.cadernos-couro .folha-virando.pra-esq { left: 148mm; transform-origin: left center; }
+.cadernos-couro .folha-virando.pra-dir { left: 0; transform-origin: right center; }
+.cadernos-couro .face { position: absolute; inset: 0; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.cadernos-couro .face.verso { transform: rotateY(180deg); }
+.cadernos-couro .sombra { position: absolute; inset: 0; z-index: 9; opacity: 0; pointer-events: none; }
+.cadernos-couro .pra-esq .frente .sombra,
+.cadernos-couro .pra-dir .verso .sombra { background: linear-gradient(90deg, rgba(20, 10, 2, .55), rgba(20, 10, 2, .1) 60%, rgba(255, 240, 210, .08)); }
+.cadernos-couro .pra-esq .verso .sombra,
+.cadernos-couro .pra-dir .frente .sombra { background: linear-gradient(270deg, rgba(20, 10, 2, .55), rgba(20, 10, 2, .1) 60%, rgba(255, 240, 210, .08)); }
+.cadernos-couro .sombra-baixo { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+.cadernos-couro .pagina.guarda {
+    background:
+      radial-gradient(ellipse 80% 75% at 50% 50%, transparent 50%, rgba(40, 20, 5, .45) 100%),
+      repeating-linear-gradient(115deg, rgba(120, 60, 20, .08) 0 2mm, transparent 2mm 5mm),
+      color-mix(in srgb, var(--couro, #643f24) 72%, #c49a6c);
+  }
+.cadernos-couro .pagina.capa.contracapa .moldura,
+.cadernos-couro .pagina.capa.contracapa .tira { display: none; }
+.cadernos-couro .controles-livro { display: flex; align-items: center; gap: 5mm; font-family: 'IM Fell English', serif; color: #e9d9b6; }
+.cadernos-couro .controles-livro button {
+    font: 30px/1 'IM Fell English', serif;
+    color: #e9d9b6;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: 0 3mm;
+  }
+.cadernos-couro .controles-livro button:hover { color: #fff3d6; }
+.cadernos-couro .controles-livro button:disabled { opacity: .25; cursor: default; }
+.cadernos-couro .controles-livro .contador { font-style: italic; font-size: 15px; min-width: 40mm; text-align: center; }
+.cadernos-couro .controles-livro select {
+    font: 15px 'IM Fell English', serif;
+    color: #3a2213;
+    background: #e3cea1;
+    border: 1px solid #8a6a44;
+    border-radius: 3px;
+    padding: 2px 6px;
+    max-width: 75mm;
+  }
+
+/* ---------- dentro do Foundry ---------- */
+.cadernos-couro .window-content { padding: 0; overflow: hidden; }
+.cadernos-couro .livro-raiz { height: 100%; min-height: 0; outline: none; }
+.cadernos-couro .pagina { color: var(--tinta); text-align: left; }
+.cadernos-couro .pagina h1 { border: 0; text-shadow: none; }
+.cadernos-couro .pagina a { color: var(--vermelho); }
+.cadernos-couro .corpo img { max-width: 100%; height: auto; border: 0; }
+.cadernos-couro .capa-imagem {
+  position: absolute; inset: 7mm 7mm 7mm 16mm; width: calc(100% - 23mm); height: calc(100% - 14mm);
+  object-fit: cover; border-radius: 2mm; opacity: .85; mix-blend-mode: multiply; border: 0;
+}
+/* pena e lixeira no canto da página (só para quem é dono) */
+.cadernos-couro .ferramentas {
+  position: absolute; right: 4mm; bottom: 3mm; z-index: 6; display: flex; gap: 1.5mm;
+  opacity: 0; transition: opacity .2s;
+}
+.cadernos-couro .lado:hover .ferramentas { opacity: 1; }
+.cadernos-couro .ferramentas button {
+  width: 7mm; height: 7mm; padding: 0; line-height: 1; font-size: 12px;
+  color: var(--tinta); background: rgba(227, 206, 161, .9);
+  border: 1px solid rgba(90, 58, 34, .5); border-radius: 50%; cursor: pointer; box-shadow: none;
+}
+.cadernos-couro .ferramentas button:hover { background: #f0dfb8; }
+.cadernos-couro .controles-livro .nova-pagina { font-size: 15px; padding: 2px 8px; border: 1px solid #8a6a44; border-radius: 3px; }
+.cadernos-couro .pagina-vazia { color: var(--lapis); font-family: 'Patrick Hand', sans-serif; font-size: 11pt; }
+
+/* ---------- letras ---------- */
+.cadernos-couro .letra-caveat { --letra: 'Caveat'; --f: 1; }
+.cadernos-couro .letra-kalam { --letra: 'Kalam'; --f: .8; }
+.cadernos-couro .letra-dancing { --letra: 'Dancing Script'; --f: .88; }
+.cadernos-couro .letra-reenie { --letra: 'Reenie Beanie'; --f: 1.08; }
+.cadernos-couro .letra-apple { --letra: 'Homemade Apple'; --f: .68; }
+.cadernos-couro .letra-aurore { --letra: 'La Belle Aurore'; --f: .9; }
+.cadernos-couro .letra-fell { --letra: 'IM Fell English'; --f: .8; }
+.cadernos-couro .letra-forma { --letra: 'Patrick Hand'; --f: .8; }
+.cadernos-couro .letra-gotica { --letra: 'UnifrakturMaguntia'; --f: .82; }
+/* a página inteira na letra do dono do caderno; trechos podem ter outra */
+.cadernos-couro .pagina[class*="letra-"] { --fp: var(--f); font-size: calc(var(--tam) * var(--f)); }
+.cadernos-couro .pagina [class*="letra-"] { font-family: var(--letra), cursive; font-size: calc(1em * var(--f) / var(--fp, 1)); }
+
+/* ---------- tintas (texto, desenho e títulos) ---------- */
+.cadernos-couro {
+  --t-preta: var(--tinta);
+  --t-lapis: var(--lapis);
+  --t-sepia: #74491f;
+  --t-verde: #2e5a2a;
+  --t-vermelha: var(--vermelho);
+  --t-azul: #1f3d8f;
+  --t-roxa: #5e1f63;
+  --t-dourada: #9c7618;
+  --t-prateada: #767c84;
+}
+.cadernos-couro .tinta-preta { color: var(--t-preta); }
+.cadernos-couro .tt-preta { --cor-titulo: var(--t-preta); }
+.cadernos-couro .tinta-lapis { color: var(--t-lapis); }
+.cadernos-couro .tt-lapis { --cor-titulo: var(--t-lapis); }
+.cadernos-couro .tinta-sepia { color: var(--t-sepia); }
+.cadernos-couro .tt-sepia { --cor-titulo: var(--t-sepia); }
+.cadernos-couro .tinta-verde { color: var(--t-verde); }
+.cadernos-couro .tt-verde { --cor-titulo: var(--t-verde); }
+.cadernos-couro .tinta-vermelha { color: var(--t-vermelha); }
+.cadernos-couro .tt-vermelha { --cor-titulo: var(--t-vermelha); }
+.cadernos-couro .tinta-azul { color: var(--t-azul); }
+.cadernos-couro .tt-azul { --cor-titulo: var(--t-azul); }
+.cadernos-couro .tinta-roxa { color: var(--t-roxa); }
+.cadernos-couro .tt-roxa { --cor-titulo: var(--t-roxa); }
+.cadernos-couro .tinta-dourada { color: var(--t-dourada); }
+.cadernos-couro .tt-dourada { --cor-titulo: var(--t-dourada); }
+.cadernos-couro .tinta-prateada { color: var(--t-prateada); }
+.cadernos-couro .tt-prateada { --cor-titulo: var(--t-prateada); }
+.cadernos-couro .corpo .tinta-lapis, .cadernos-couro .margem .tinta-lapis { opacity: .9; }
+/* tinta de metal brilha um pouco */
+.cadernos-couro .pagina :is(span, ins).tinta-dourada, .cadernos-couro .tt-dourada :is(h1, .corpo h2) { text-shadow: 0 0 1px rgba(255, 226, 140, .8), 0 .5px 0 rgba(90, 60, 0, .35); }
+.cadernos-couro .pagina :is(span, ins).tinta-prateada, .cadernos-couro .tt-prateada :is(h1, .corpo h2) { text-shadow: 0 0 1px rgba(245, 248, 255, .9), 0 .5px 0 rgba(30, 30, 40, .35); }
+
+/* ---------- letra dos títulos ---------- */
+.cadernos-couro .tl-caveat { --letra-titulo: 'Caveat'; --ft: 1.15; }
+.cadernos-couro .tl-kalam { --letra-titulo: 'Kalam'; --ft: 0.85; }
+.cadernos-couro .tl-dancing { --letra-titulo: 'Dancing Script'; --ft: 1; }
+.cadernos-couro .tl-reenie { --letra-titulo: 'Reenie Beanie'; --ft: 1.25; }
+.cadernos-couro .tl-apple { --letra-titulo: 'Homemade Apple'; --ft: 0.72; }
+.cadernos-couro .tl-aurore { --letra-titulo: 'La Belle Aurore'; --ft: 1; }
+.cadernos-couro .tl-fell { --letra-titulo: 'IM Fell English'; --ft: 1; }
+.cadernos-couro .tl-forma { --letra-titulo: 'Patrick Hand'; --ft: 0.95; }
+.cadernos-couro .tl-gotica { --letra-titulo: 'UnifrakturMaguntia'; --ft: 0.9; }
+.cadernos-couro .pagina:not(.tl-classica)[class*=" tl-"] h1 { font-size: calc(23pt * var(--ft, 1)); }
+.cadernos-couro .pagina:not(.tl-classica)[class*=" tl-"] .corpo h2 { font-size: calc(14pt * var(--ft, 1)); font-style: normal; }
+.cadernos-couro .pagina:not(.tl-classica)[class*=" tl-"] .capitular { font-family: inherit; font-size: 1.35em; vertical-align: -.05em; }
+
+/* ---------- desenho à mão e símbolos ---------- */
+.cadernos-couro .livre { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 4; pointer-events: none; overflow: visible; }
+.cadernos-couro .livre path { fill: none; stroke: currentColor; stroke-width: .45; stroke-linecap: round; stroke-linejoin: round; }
+.cadernos-couro .livre path.tinta-lapis { stroke-width: .3; opacity: .85; }
+.cadernos-couro .livre use { opacity: .9; }
+.cadernos-couro .pagina.desenhando .livre,
+.cadernos-couro .pagina.pondo-selo .livre { pointer-events: auto; cursor: crosshair; touch-action: none; }
+
+/* ---------- escrevendo ---------- */
+.cadernos-couro .livro-aberto.escrevendo .lado { cursor: default; }
+.cadernos-couro .escrevendo .ferramentas { display: none; }
+.cadernos-couro .escrevendo [contenteditable] { outline: none; white-space: pre-wrap; cursor: text; border-radius: 1mm; }
+.cadernos-couro .escrevendo [contenteditable]:focus { background: rgba(255, 248, 225, .18); box-shadow: 0 0 0 1mm rgba(255, 248, 225, .18); }
+.cadernos-couro .escrevendo [data-dica]:empty::before { content: attr(data-dica); opacity: .35; }
+.cadernos-couro .escrevendo .cabeca { min-width: 20mm; min-height: 1em; }
+.cadernos-couro .escrevendo .margem { overflow: visible; }
+.cadernos-couro .escrevendo .margem .rabisco:empty, .cadernos-couro .escrevendo .margem .mesa:empty { min-height: 1.2em; }
+.cadernos-couro .barra-pena {
+  display: flex; flex-wrap: wrap; gap: 2.5mm 4mm; align-items: center; justify-content: center;
+  max-width: 300mm; margin: 0 auto; font: 15px 'IM Fell English', serif; color: #e9d9b6;
+}
+.cadernos-couro .barra-pena .grupo { display: inline-flex; gap: 1.5mm; }
+.cadernos-couro .barra-pena label { display: inline-flex; align-items: center; gap: 1.5mm; white-space: nowrap; }
+.cadernos-couro .barra-pena button,
+.cadernos-couro .barra-pena select {
+  font: 15px 'IM Fell English', serif; color: #3a2213; background: #e3cea1;
+  border: 1px solid #8a6a44; border-radius: 3px; padding: 2px 8px; cursor: pointer; width: auto; height: auto; line-height: 1.3;
+}
+.cadernos-couro .barra-pena button:hover { background: #f0dfb8; }
+.cadernos-couro .barra-pena button.ativo { background: #8b1e12; color: #f6e7c6; border-color: #5c140b; }
+.cadernos-couro .barra-pena button.principal { background: #4e6b3a; color: #f6e7c6; border-color: #2f4223; }
+.cadernos-couro .barra-pena .aviso { flex-basis: 100%; text-align: center; font-style: italic; color: #ffcf9e; min-height: 1.2em; }
+
+/* ---------- papéis ---------- */
+.cadernos-couro .papel-creme .papel { filter: brightness(1.1) saturate(.55); }
+.cadernos-couro .papel-escuro .papel { filter: sepia(.5) brightness(.76) contrast(1.08); }
+.cadernos-couro .papel-pautado .corpo {
+  background-image: repeating-linear-gradient(transparent 0 calc(1lh - 1px), rgba(70, 90, 130, .3) calc(1lh - 1px) 1lh);
+}
+.cadernos-couro .papel-quadriculado .miolo {
+  background-image: linear-gradient(rgba(70, 90, 130, .2) 1px, transparent 1px), linear-gradient(90deg, rgba(70, 90, 130, .2) 1px, transparent 1px);
+  background-size: 5mm 5mm;
+}
+
+/* ---------- estilos de capa ---------- */
+.cadernos-couro .cantos { display: none; position: absolute; inset: 0; pointer-events: none; z-index: 2; --metal: #b38f4c; }
+.cadernos-couro .estilo-encadernado .cantos,
+.cadernos-couro .estilo-grimorio .cantos,
+.cadernos-couro .estilo-tomo .cantos {
+  display: block;
+  background:
+    linear-gradient(225deg, var(--metal) 0 10mm, rgba(60, 40, 10, .7) 10mm 10.6mm, transparent 10.6mm) right top / 16mm 16mm no-repeat,
+    linear-gradient(315deg, var(--metal) 0 10mm, rgba(60, 40, 10, .7) 10mm 10.6mm, transparent 10.6mm) right bottom / 16mm 16mm no-repeat,
+    linear-gradient(135deg, var(--metal) 0 10mm, rgba(60, 40, 10, .7) 10mm 10.6mm, transparent 10.6mm) 12mm 0 / 16mm 16mm no-repeat,
+    linear-gradient(45deg, var(--metal) 0 10mm, rgba(60, 40, 10, .7) 10mm 10.6mm, transparent 10.6mm) 12mm 100% / 16mm 16mm no-repeat;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .6));
+}
+.cadernos-couro .estilo-encadernado .cantos { --metal: #a9a39a; }
+.cadernos-couro .estilo-tomo .cantos::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 12mm;
+  background: repeating-linear-gradient(180deg, transparent 0 32mm, rgba(0, 0, 0, .5) 32mm 32.6mm, rgba(255, 220, 170, .22) 32.6mm 35mm, rgba(0, 0, 0, .5) 35mm 35.6mm);
+}
+/* títulos dourados nas capas escuras */
+.cadernos-couro .estilo-preto :is(.titulo-capa, .subtitulo-capa, .marca),
+.cadernos-couro .estilo-grimorio :is(.titulo-capa, .subtitulo-capa, .marca),
+.cadernos-couro .estilo-tomo :is(.titulo-capa, .subtitulo-capa, .marca),
+.cadernos-couro .estilo-diario :is(.titulo-capa, .subtitulo-capa, .marca) {
+  color: #d1ab5f; text-shadow: 0 1px 1px rgba(0, 0, 0, .85), 0 0 1px rgba(255, 220, 150, .3);
+}
+.cadernos-couro .estilo-preto .moldura, .cadernos-couro .estilo-tomo .moldura, .cadernos-couro .estilo-diario .moldura { border-color: rgba(209, 171, 95, .55); }
+.cadernos-couro .capa.estilo-preto::before { border-color: rgba(205, 195, 175, .45); }
+.cadernos-couro .capa.estilo-encadernado::before { border-style: solid; border-width: 1px; border-color: rgba(230, 220, 190, .25); }
+.cadernos-couro .estilo-encadernado :is(.titulo-capa, .subtitulo-capa, .marca) { color: #e6dcc0; text-shadow: 0 1px 1px rgba(0, 0, 0, .7); }
+.cadernos-couro .estilo-encadernado .moldura { border: 2px solid rgba(230, 220, 190, .5); background: rgba(230, 220, 190, .08); }
+/* grimório: moldura dourada e fecho com pedra */
+.cadernos-couro .capa.estilo-grimorio::before { border: 3px double rgba(214, 174, 92, .75); }
+.cadernos-couro .estilo-grimorio .moldura { border: 3px double rgba(214, 174, 92, .8); }
+.cadernos-couro .estilo-grimorio .tira { height: 12mm; top: 105mm; border-radius: 1mm 0 0 1mm; background: linear-gradient(#e0bd73, #a2803f 55%, #6d5326); }
+.cadernos-couro .estilo-grimorio .tira::before { border: 1px solid rgba(70, 45, 10, .6); border-right: none; }
+.cadernos-couro .estilo-grimorio .botao { width: 8mm; height: 8mm; top: 2mm; background: radial-gradient(circle at 35% 30%, #ffb0a0, #b01818 55%, #4a0606); border: 1.5px solid #e0bd73; }
+.cadernos-couro .estilo-grimorio .botao::before, .cadernos-couro .estilo-grimorio .botao::after { display: none; }
+.cadernos-couro .estilo-grimorio .cordao, .cadernos-couro .estilo-diario .cordao { display: none; }
+/* diário: fecho de metal com fechadura */
+.cadernos-couro .estilo-diario .tira { width: 32mm; height: 13mm; top: 105mm; border-radius: 1.5mm 0 0 1.5mm; background: linear-gradient(#d4cdbd, #908a7d 55%, #5d584f); }
+.cadernos-couro .estilo-diario .tira::before { border: 1px solid rgba(40, 40, 40, .4); border-right: none; }
+.cadernos-couro .estilo-diario .botao { border-radius: 1.5mm; background: linear-gradient(#ece5d4, #a39b86); top: 1.5mm; height: 10mm; }
+.cadernos-couro .estilo-diario .botao::before { left: 4.35mm; top: 2.6mm; width: 1.4mm; height: 1.4mm; background: #1d1a16; }
+.cadernos-couro .estilo-diario .botao::after { left: 4.8mm; right: auto; top: 3.6mm; width: .5mm; height: 3mm; border-radius: 0; background: #1d1a16; }
+/* caderneta: couro cru, sem costura, amarrada com cordão */
+.cadernos-couro .capa.estilo-caderneta::before { display: none; }
+.cadernos-couro .estilo-caderneta .moldura { border: none; box-shadow: none; }
+.cadernos-couro .estilo-caderneta .titulo-capa { font-family: var(--letra), cursive; font-size: 32pt; color: #2e1c0e; }
+.cadernos-couro .estilo-caderneta .tira { width: 100%; height: 2.2mm; top: 112mm; border-radius: 0; background: linear-gradient(#d9bd8c, #94723f); box-shadow: 0 1px 2px rgba(0, 0, 0, .5); }
+.cadernos-couro .estilo-caderneta .tira::before, .cadernos-couro .estilo-caderneta .botao { display: none; }
+.cadernos-couro .estilo-caderneta .cordao { right: 18mm; }
+
+/* capas que não são couro marrom: manchas neutras, para não puxar tudo para o marrom */
+.cadernos-couro .capa:not(.estilo-couro):not(.estilo-caderneta) {
+  background:
+    radial-gradient(ellipse 78% 74% at 52% 50%, transparent 55%, rgba(18, 8, 3, .6) 100%),
+    radial-gradient(circle at 100% 0, rgba(170, 160, 150, .38), transparent 13mm),
+    radial-gradient(circle at 100% 100%, rgba(170, 160, 150, .32), transparent 11mm),
+    radial-gradient(circle at 0 100%, rgba(170, 160, 150, .2), transparent 9mm),
+    radial-gradient(ellipse 30mm 12mm at 38% 80%, rgba(22, 10, 4, .35), transparent),
+    radial-gradient(ellipse 22mm 5mm at 64% 27%, rgba(170, 160, 150, .16), transparent),
+    linear-gradient(90deg, rgba(0, 0, 0, .5) 0, rgba(0, 0, 0, .18) 9mm, rgba(255, 215, 165, .1) 10mm, rgba(0, 0, 0, .2) 11mm, transparent 12.5mm),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='800'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .12  0 0 0 0 .06  0 0 0 0 .02  1.2 0 0 0 -.35'/></filter><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='3'/><feColorMatrix values='0 0 0 0 .02  0 0 0 0 .02  0 0 0 0 .02  1.6 0 0 0 -.7'/></filter><rect width='100%' height='100%' filter='url(%23m)'/><rect width='100%' height='100%' filter='url(%23g)'/></svg>"),
+    var(--couro, #643f24);
+}
+
+/* letras altas pedem mais espaço entre as linhas */
+.cadernos-couro .pagina.letra-apple, .cadernos-couro .pagina [class*="letra-apple"] { line-height: 1.45; }
+.cadernos-couro .pagina.letra-aurore, .cadernos-couro .pagina.letra-dancing { line-height: 1.15; }

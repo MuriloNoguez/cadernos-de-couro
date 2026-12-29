@@ -1,0 +1,17 @@
+{
+  "id": "cadernos-de-couro",
+  "title": "Cadernos de Couro",
+  "description": "Cadernos que abrem como livros de verdade: capa fechada, duas páginas, folha que vira. Cada jogador tem o seu, com tipo de livro, papel, letra e tinta próprios. Escrever risca em vez de apagar, dá para corrigir por cima, anotar no canto, carimbar símbolos e rabiscar à mão. O caderno pode virar item no inventário.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Murilo Noguêz", "url": "https://github.com/MuriloNoguez" }],
+  "url": "https://github.com/MuriloNoguez/cadernos-de-couro",
+  "manifest": "https://github.com/MuriloNoguez/cadernos-de-couro/releases/latest/download/module.json",
+  "download": "https://github.com/MuriloNoguez/cadernos-de-couro/releases/download/v1.0.0/cadernos-de-couro.zip",
+  "bugs": "https://github.com/MuriloNoguez/cadernos-de-couro/issues",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/cadernos.css"],
+  "languages": []
+}
