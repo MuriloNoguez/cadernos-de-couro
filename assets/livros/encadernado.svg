@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="capa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#677f6f"/><stop offset=".55" stop-color="#35553f"/><stop offset="1" stop-color="#1f3325"/>
+    </linearGradient>
+    <linearGradient id="lombada" x1="0" x2="1">
+      <stop offset="0" stop-color="#17261c"/><stop offset=".6" stop-color="#2a4432"/><stop offset="1" stop-color="#1a2a1f"/>
+    </linearGradient>
+    <linearGradient id="folhas" x1="0" x2="1">
+      <stop offset="0" stop-color="#d9c59a"/><stop offset="1" stop-color="#f1e3bf"/>
+    </linearGradient>
+    <filter id="sombra"><feDropShadow dx="3" dy="5" stdDeviation="4" flood-opacity=".45"/></filter>
+  </defs>
+  <g filter="url(#sombra)">
+    <path d="M192 38 L212 42 L212 224 L62 224 L62 214 Z" fill="#1a2a1f"/>
+    <path d="M194 40 L209 44 L209 219 L194 215 Z" fill="url(#folhas)"/>
+    <path d="M197 54 L208 57 M197 90 L208 92 M197 130 L208 132 M197 170 L208 171 M197 198 L208 200" stroke="#b9a173" stroke-width="1.2"/>
+    <rect x="52" y="30" width="144" height="184" rx="7" fill="url(#capa)"/>
+    <rect x="52" y="30" width="20" height="184" rx="6" fill="url(#lombada)"/>
+    <path d="M72 32 L72 212" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="82" y="40" width="104" height="164" rx="4" fill="none" stroke="#cfc7b0" stroke-width="2" stroke-dasharray="6 4" opacity=".75"/>
+    <path d="M196 30 L196 58 L168 30 Z M196 214 L196 186 L168 214 Z M72 30 L100 30 L72 58 Z M72 214 L100 214 L72 186 Z" fill="#b8b2a6" stroke="#5f5a52" stroke-width="2"/>
+    <rect x="96" y="80" width="76" height="40" fill="#e8dfc4" stroke="#8a826e" stroke-width="2"/><path d="M106 94 L162 94 M106 106 L150 106" stroke="#6b604a" stroke-width="3"/>
+  </g>
+</svg>
