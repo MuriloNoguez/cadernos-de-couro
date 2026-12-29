@@ -1,0 +1,958 @@
+{
+ "name": "Caderno de Receitas",
+ "flags": {
+  "core": {
+   "sheetClass": "cadernos-de-couro.CadernoSheet"
+  },
+  "cadernos-de-couro": {
+   "capa": {
+    "titulo": "Caderno de Receitas",
+    "subtitulo": "de Tobi Melin",
+    "marca": "Lindvale",
+    "estilo": "couro",
+    "cor": "#643f24",
+    "tira": true,
+    "letra": "caveat",
+    "letraTitulo": "classica",
+    "tintaTitulo": "vermelha"
+   }
+  }
+ },
+ "pages": [
+  {
+   "name": "rosto",
+   "type": "text",
+   "sort": 100000,
+   "text": {
+    "content": "<p>Este caderno é de <strong>Tobi Melin</strong>, cozinheiro da taverna de Haldor Brenn, em Lindvale.</p>\n<p>Se achar, devolve. Tem recompensa: pão de mel.</p>\n<p>Se for ler, lava a mão antes. Se for cozinhar alguma coisa daqui, lava a mão também. E prova antes de servir.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "branco",
+     "titulo": "",
+     "desenho": [
+      "colher"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Valdheim",
+   "type": "text",
+   "sort": 200000,
+   "text": {
+    "content": "<h2>Onde</h2>\n<p>Lindvale, onde eu trabalho. Altaberg, a capital escavada. E as Minas Baixas.</p>\n<h2>O que se come</h2>\n<p>Pão escuro, salsicha defumada, batata cozida, queijo de cabra, sopa de cevada e pão de mel, que é coisa de Lindvale.</p>\n<h2>O que se bebe</h2>\n<p>Cerveja escura e aguardente de pinho.</p>\n<h2>Bom saber</h2>\n<p>Altaberg cheira a fumaça de lenha e pão escuro. O vinho vem de Belmare, trocado por metal. E em toda casa se deixa um pratinho de pão e leite pros Kobbels.</p>\n<h2>Perguntar</h2>\n<p>&quot;Qual pão vocês fazem aqui?&quot; E, longe de casa: &quot;alguém sabe fazer pão de mel?&quot;</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mapa",
+     "titulo": "Valdheim",
+     "cabeca": "Mapa da comida",
+     "rende": "Casa. Montanha, pinheiro, rio gelado e neve.",
+     "rabiscos": [
+      "Pão de mel de Lindvale é famoso. O da minha mãe é melhor. Não contar pro Haldor."
+     ],
+     "desenho": [
+      "cabra"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Pão de Mel de Lindvale",
+   "type": "text",
+   "sort": 300000,
+   "text": {
+    "content": "<p>Todo mundo em Lindvale jura que sabe esta receita. Ninguém sabe.</p>\n<h2>O que vai</h2>\n<ul>\n<li>1 caneca de mel e meia de açúcar mascavo</li>\n<li>2 nacos de manteiga do tamanho de um ovo</li>\n<li>2 ovos e meia caneca de leite (de cabra, se for lá de casa)</li>\n<li>1 caneca de farinha de trigo e 1 de centeio</li>\n<li>1 colherzinha de pó de chifre, pra crescer</li>\n<li>1 colherzinha de canela, meia de cravo, meia de gengibre</li>\n<li>mais mel, pra pincelar</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Esquenta o mel, o açúcar e a manteiga em fogo baixo até derreter. Sem ferver! Deixa amornar.</li>\n<li>Bate os ovos com o leite e junta no mel.</li>\n<li>Mistura as farinhas, o pó de chifre e as especiarias. Vai juntando aos poucos, mexendo até ficar liso.</li>\n<li>Forma untada, forno brando, <del>nove ou dez</del> <ins>oito</ins> canções. Pronto quando o palito sai limpo.\n<small>O forno do Haldor é mais quente que o da mãe. Queimei a primeira fornada inteira.</small></li>\n<li>Ainda quente, pincela mel. Embrulha num pano e espera um dia. Fica mais macio. Eu sei, é difícil.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Pão de Mel de Lindvale",
+     "cabeca": "Valdheim",
+     "rende": "Rende uma forma, 12 fatias. Leva uma hora e pouco, mais um dia descansando. Dificuldade 2 de 3.",
+     "rabiscos": [
+      "Aguenta dias na mochila. A mochila ficou com cheiro de pão de mel pra sempre."
+     ],
+     "mesa": [
+      "Prato de Assinatura do Tobi: utensílios de cozinheiro, CD 13.",
+      "Dura dias na mochila. Presente perfeito pra quem abriga o grupo."
+     ],
+     "desenho": [
+      "trigo"
+     ],
+     "marcas": [
+      "dedo"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Sopa de Cevada com Salsicha Defumada",
+   "type": "text",
+   "sort": 400000,
+   "text": {
+    "content": "<p>Comida de mineiro. Aguenta qualquer frio.</p>\n<h2>O que vai</h2>\n<ul>\n<li>1 caneca de cevada</li>\n<li>2 salsichas defumadas, em rodelas</li>\n<li><del>3</del> <ins>4</ins> batatas, 2 cenouras, 1 cebola e 1 alho-poró\n<small>Com 3 o Haldor disse que tava rala.</small></li>\n<li>2 dentes de alho</li>\n<li>uma jarra e meia de caldo de carne</li>\n<li>louro, tomilho, manteiga, sal e pimenta</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Doura a salsicha numa colher de pau de manteiga. Tira e guarda.</li>\n<li>Na mesma panela, a cebola, o alho-poró, a cenoura e o alho.</li>\n<li>Entra a cevada, o caldo e o louro. Fogo baixo, sete ou oito canções.</li>\n<li>Agora as batatas. Mais cinco canções, até a cevada amaciar.</li>\n<li>Volta a salsicha e acerta o sal. Serve com pão escuro e queijo de cabra ralado por cima.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Sopa de Cevada com Salsicha Defumada",
+     "cabeca": "Valdheim",
+     "rende": "Rende 4 tigelas. Leva uma hora. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Regra número um da cozinha: quem cozinha prova primeiro. Regra número dois: anotar quando a regra número um der errado."
+     ],
+     "mesa": [
+      "Boa pra Prova em Equipe no acampamento (CD 10)."
+     ],
+     "desenho": [
+      "colher"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Pão Escuro da Mina",
+   "type": "text",
+   "sort": 500000,
+   "text": {
+    "content": "<p>Pão de mineiro. Pesado, escuro, e dura a semana inteira.</p>\n<h2>O que vai</h2>\n<ul>\n<li>3 canecas de farinha de centeio e 1 de trigo</li>\n<li>1 caneca e meia de água morna</li>\n<li>1 punhado de massa velha do pão da véspera</li>\n<li>1 colher de pau de mel</li>\n<li>1 colherzinha de sal e 1 de cominho</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Desmancha a massa velha e o mel na água morna.</li>\n<li>Junta as farinhas, o sal e o cominho. Amassa até soltar da mão. Massa de centeio é grudenta. Aceita.</li>\n<li>Cobre com um pano e deixa descansar duas horas, perto do fogo.</li>\n<li>Faz dois pães redondos e deixa mais uma hora.</li>\n<li>Forno quente por seis canções, depois forno brando por <del>dez</del> <ins>seis</ins>. Pronto quando bate embaixo e faz barulho de oco.\n<small>Com dez, virou carvão. A casca é só a casca.</small></li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Pão Escuro da Mina",
+     "cabeca": "Valdheim",
+     "rende": "Rende 2 pães. Leva umas quatro horas, quase todas esperando. Dificuldade 2 de 3.",
+     "rabiscos": [
+      "Pratinho de pão e leite pros Kobbels, perto do forno. Sempre."
+     ],
+     "mesa": [
+      "Cozinhar: utensílios de cozinheiro, CD 13. Com pressa, CD 15."
+     ],
+     "desenho": [
+      "trigo"
+     ],
+     "marcas": [
+      "queimado"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Batatas com Manteiga e Queijo de Cabra",
+   "type": "text",
+   "sort": 600000,
+   "text": {
+    "content": "<p>Batata pequena, com casca e tudo. Comida de quem volta da mina com fome.</p>\n<h2>O que vai</h2>\n<ul>\n<li>uma libra e um tanto de batatas pequenas</li>\n<li>1 punhado de sal grosso e 1 folha de louro</li>\n<li>1 naco de manteiga do tamanho de um ovo</li>\n<li>1 punhado de queijo de cabra esfarelado</li>\n<li>1 punhado de cebolinha e salsa picadas</li>\n<li>1 pitada de pimenta</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Lava as batatas, sem descascar. Panela com água fria, sal e louro.</li>\n<li>Leva ao fogo até ferver. Baixa e deixa cinco canções, até o garfo entrar sem esforço.</li>\n<li>Escorre e deixa secar um instante no vapor.</li>\n<li>Derrete a manteiga na panela quente. Volta as batatas e amassa de leve com as costas da colher.</li>\n<li>Queijo, ervas e pimenta por cima. Serve quente.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Batatas com Manteiga e Queijo de Cabra",
+     "cabeca": "Valdheim",
+     "rende": "Rende 4 pratos. Leva meia hora. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "O queijo é da casa dos meus pais. Nenhum outro serve."
+     ],
+     "mesa": [
+      "Comida simples: utensílios de cozinheiro, CD 10."
+     ],
+     "desenho": [
+      "cabra"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Salsicha na Cerveja Escura",
+   "type": "text",
+   "sort": 700000,
+   "text": {
+    "content": "<p>Salsicha, cebola e cerveja. Valdheim inteira numa panela.</p>\n<h2>O que vai</h2>\n<ul>\n<li>4 salsichas defumadas</li>\n<li>2 cebolas grandes, em fatias</li>\n<li>1 naco de manteiga do tamanho de um ovo</li>\n<li>1 caneca de cerveja escura</li>\n<li>1 colher de pau de mel</li>\n<li>1 folha de louro, sal e pimenta</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Fura as salsichas e doura na manteiga. Tira e guarda.</li>\n<li>Na mesma panela, a cebola em fogo baixo, três canções, até dourar.</li>\n<li>Entra a cerveja, o mel e o louro. Raspa o fundo da panela.</li>\n<li>Volta as salsichas. Tampa e deixa o molho apurar, duas ou três canções.</li>\n<li>Acerta o sal. Serve com pão escuro e batatas.</li>\n</ol>\n<p><small>Cerveja demais deixa o molho amargo. Fui provando até acertar. Quer dizer, até a caneca acabar.</small></p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Salsicha na Cerveja Escura",
+     "cabeca": "Valdheim",
+     "rende": "Rende 4 pratos. Leva meia hora. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Sobrou molho? Passa o pão. Isso não é pergunta."
+     ],
+     "mesa": [
+      "Cozinhar: utensílios de cozinheiro, CD 13. Sem a cerveja escura, CD 15."
+     ],
+     "desenho": [
+      "tacho"
+     ],
+     "marcas": [
+      "dedo"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Ventara",
+   "type": "text",
+   "sort": 800000,
+   "text": {
+    "content": "<h2>Onde</h2>\n<p>Vau do Vento, das casas de chá. Campina Dourada, de trigo e arroz. Ribeira Clara, dos pescadores.</p>\n<h2>O que se come</h2>\n<p>Arroz, peixe de rio, bolinhos no vapor, legumes em conserva e ensopado de carne com nabo.</p>\n<h2>O que se bebe</h2>\n<p>Chá verde em toda conversa. Vinho de arroz nas festas.</p>\n<h2>Bom saber</h2>\n<p>Hospitalidade é sagrada: viajante sempre ganha abrigo, mas prova seu valor com uma história ou canção. Tem oferta nos santuários da estrada. E chamam a gente de Valdheim de &quot;toupeiras&quot;.</p>\n<h2>Perguntar</h2>\n<p>&quot;Qual chá combina com essa tempestade?&quot; e &quot;O que se come no Festival das Pipas?&quot;</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mapa",
+     "titulo": "Ventara",
+     "cabeca": "Mapa da comida",
+     "rende": "Planícies, vento, sinos e a tempestade que nunca para.",
+     "rabiscos": [
+      "Me chamaram de toupeira. Mas o bolinho deles é bom demais. Nota: cinco colheres de pau. (Não contar pra minha mãe.)"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Bolinhos no Vapor de Carne e Nabo",
+   "type": "text",
+   "sort": 900000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>Massa: 3 canecas de farinha, 1 colherzinha de fermento de pão, 1 colher de pau de açúcar, 1 caneca de água morna, uma pitada de sal</li>\n<li>Recheio: meia libra e um pouco de carne de porco picada fininha, meio nabo ralado e espremido, 2 talos de cebolinha, 1 colherzinha de gengibre ralado, 1 colher de pau de molho escuro de feijão, 1 colherzinha de óleo de gergelim</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Mistura a massa, sova o tempo de uma canção e deixa crescer coberta por uma hora.</li>\n<li>Mistura tudo do recheio.</li>\n<li>Doze bolinhas. <small>Saíram onze. Não sei o que aconteceu com a décima segunda.</small>\nAbre cada uma, põe uma colherada de recheio e fecha torcendo as bordas no alto.</li>\n<li>Descansam umas três canções, cada um no seu quadradinho de papel.</li>\n<li>Vapor, panela tampada, quatro canções. <mark>NÃO</mark> ABRE A TAMPA NO MEIO.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Bolinhos no Vapor de Carne e Nabo",
+     "cabeca": "Ventara",
+     "rende": "Rende 12 bolinhos. Leva uma hora e meia. Dificuldade 3 de 3.",
+     "rabiscos": [
+      "Abri a tampa no meio uma vez. Uma vez."
+     ],
+     "mesa": [
+      "Prato difícil: CD 15.",
+      "Paga a hospitalidade de Ventara com comida, em vez de história."
+     ],
+     "marcas": [
+      "rabisco"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Ensopado de Carne com Nabo",
+   "type": "text",
+   "sort": 1000000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>uma libra e um tanto de carne de boi, em cubos</li>\n<li>1 nabo grande, 1 cenoura e 1 cebola</li>\n<li>3 fatias de gengibre</li>\n<li>3 colheres de pau de molho escuro de feijão e 1 de açúcar</li>\n<li>1 caneca de vinho de arroz (ou água)</li>\n<li>cebolinha e arroz, pra servir</li>\n<li>Conserva: pepino e rabanete fatiados, meia caneca de vinagre de arroz, 1 colher de pau de açúcar e 1 de sal</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Doura a carne aos poucos. Junta a cebola e o gengibre.</li>\n<li>Molho, açúcar, vinho e água até cobrir. Tampa e fogo baixo por uma hora.\n<small>Ou até acabar o bule de chá.</small></li>\n<li>Nabo e cenoura. Mais dez canções.</li>\n<li>Enquanto isso, a conserva: legumes com vinagre, açúcar e sal, descansando sete canções.</li>\n<li>Serve em cima do arroz, cebolinha por cima e a conserva do lado.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Ensopado de Carne com Nabo",
+     "cabeca": "Ventara",
+     "rende": "Rende 4 pratos. Leva duas horas. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Em Ventara tem chá em toda conversa. Até pra pechinchar nabo."
+     ],
+     "mesa": [
+      "Com chá verde e uma história: vale como Julgamento dos Jurados (CD 13)."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Belmare",
+   "type": "text",
+   "sort": 1100000,
+   "text": {
+    "content": "<h2>Onde</h2>\n<p>Lumière, a cidade sobre as águas. Os Afogados, dos pescadores. E as Ilhas de Sal.</p>\n<h2>O que se come</h2>\n<p>Frutos do mar, pães longos, queijos cremosos, doces folhados e ensopado de peixe com açafrão.</p>\n<h2>O que se bebe</h2>\n<p>Vinho.</p>\n<h2>Bom saber</h2>\n<p>Cheira a sal e pão quente. Tem vinhedos no interior. Ao entrar numa casa, molha os dedos na bacia de água benta. E brigam com Zahara pra ver quem tem a melhor cozinha.</p>\n<h2>Perguntar</h2>\n<p>&quot;É verdade que vocês cozinham melhor que Zahara?&quot; (Preparar os ouvidos pro discurso.)</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mapa",
+     "titulo": "Belmare",
+     "cabeca": "Mapa da comida",
+     "rende": "A ilha das catedrais, canais, tribunais e pão quente.",
+     "rabiscos": [
+      "Molhar os dedos na bacia de água benta antes de pegar o pão. Aprendi do jeito difícil."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Ensopado de Peixe com Açafrão",
+   "type": "text",
+   "sort": 1200000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>uma libra e um tanto de peixe branco firme, em pedaços</li>\n<li>meia libra e um pouco de mexilhão ou camarão</li>\n<li>1 cebola e 1 bulbo de erva-doce fatiados</li>\n<li>3 dentes de alho e 3 tomates picados</li>\n<li><del>1 pitada</del> <ins>8 fios contados</ins> de açafrão em 2 colheres de pau de água morna</li>\n<li>1 copo de vinho branco e 1 jarra de caldo de peixe</li>\n<li>1 tira de casca de laranja</li>\n<li>azeite, sal, pimenta e pão longo torrado com alho</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Refoga no azeite a cebola, a erva-doce e o alho até amaciar.</li>\n<li>Tomate e vinho. Deixa reduzir uma canção.</li>\n<li>Caldo, açafrão e a casca de laranja. Quatro canções.</li>\n<li>O peixe e, por último, os frutos do mar. Só até o ponto: umas duas canções.</li>\n<li>Serve com o pão torrado. Em Belmare se molha o pão no caldo.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Ensopado de Peixe com Açafrão",
+     "cabeca": "Belmare",
+     "rende": "Rende 4 pratos. Leva uma hora. Dificuldade 2 de 3.",
+     "rabiscos": [
+      "Açafrão vale mais que a minha faca. Contar os fios."
+     ],
+     "mesa": [
+      "Bem feito em Lumière é obra-prima: CD 18. Impressiona até juiz."
+     ],
+     "desenho": [
+      "peixe"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Folhados de Creme das Pontes",
+   "type": "text",
+   "sort": 1300000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>1 rolo de massa folhada (do padeiro, ou feita na véspera)</li>\n<li>2 canecas de leite</li>\n<li>3 gemas e meia caneca de açúcar</li>\n<li>2 colheres de pau de amido</li>\n<li>casca de limão e um pouco de baunilha</li>\n<li>canela e açúcar, pra polvilhar</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Esquenta o leite com a casca de limão. Bate as gemas com o açúcar e o amido.</li>\n<li>Junta o leite quente aos poucos, volta pro fogo e mexe sem parar até engrossar. Deixa esfriar.</li>\n<li>Enrola a massa, corta em 12 rodelas e forra as forminhas apertando com o dedão.</li>\n<li>Creme até três quartos. Forno quente, umas quatro canções, até dourar em cima.\n<small>Primeira fornada queimou embaixo. O forno esquenta mais do lado esquerdo: girar a forma no meio.</small></li>\n<li>Canela e açúcar por cima. Come morno, num café em cima do canal.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Folhados de Creme das Pontes",
+     "cabeca": "Belmare",
+     "rende": "Rende 12 folhados. Leva uma hora. Dificuldade 2 de 3.",
+     "rabiscos": [
+      "Manteiga quente, folhado triste. Massa sempre gelada."
+     ],
+     "mesa": [
+      "Doce de presente: bom pra fazer as pazes depois de um processo (em Belmare tudo vira processo)."
+     ],
+     "marcas": [
+      "queimado"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Zahara",
+   "type": "text",
+   "sort": 1400000,
+   "text": {
+    "content": "<h2>Onde</h2>\n<p>Gulzar, a cidade nas árvores. Paridez, das rosas, romãs e laranjeiras. E o Mar de Areia Vermelha.</p>\n<h2>O que se come</h2>\n<p>Arroz com açafrão, frutas secas, pão achatado, cordeiro com especiarias, doces de pistache e água de rosas.</p>\n<h2>O que se bebe</h2>\n<p>Chá de cardamomo.</p>\n<h2>Bom saber</h2>\n<p>Todo visitante ganha chá de cardamomo. Aceita antes de dizer o que quer: recusar é falta de educação. As especiarias chegam de navio. Nos debates se apostam doces. E o mel alimenta as lanternas de vaga-lume.</p>\n<h2>Perguntar</h2>\n<p>&quot;O que você pesquisa?&quot; E depois: &quot;Essa especiaria é venenosa?&quot;</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mapa",
+     "titulo": "Zahara",
+     "cabeca": "Mapa da comida",
+     "rende": "O reino dos estudiosos: floresta viva e deserto vermelho.",
+     "rabiscos": [
+      "Aceitei sete chás num dia só, pra não ser mal-educado. Não dormi. Valeu a pena."
+     ],
+     "marcas": [
+      "rabisco"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Arroz com Açafrão e Cordeiro",
+   "type": "text",
+   "sort": 1500000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>uma libra e um tanto de cordeiro, em cubos</li>\n<li>2 canecas de arroz de grão comprido, lavado</li>\n<li>1 pitada de açafrão em 3 colheres de pau de água quente</li>\n<li>1 cebola grande fatiada</li>\n<li>4 bagas de cardamomo, 1 pau de canela, 3 cravos, 1 colherzinha de cominho</li>\n<li>meia caneca de frutas secas e um punhado de pistache</li>\n<li>3 colheres de pau de manteiga e 3 canecas de caldo</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Doura a cebola na manteiga até caramelizar. Guarda metade pra enfeitar.</li>\n<li>Doura o cordeiro com as especiarias e o cominho. Um pouco de caldo, tampa, dez canções.</li>\n<li>Arroz, o resto do caldo e as frutas secas. Tampa, fogo baixo, quatro canções. <mark>Não mexe.</mark>\n<small>Mexi. Grudou.</small></li>\n<li>Açafrão por cima, em faixas. Apaga o fogo e descansa tampado duas canções e meia.</li>\n<li>Cebola e pistache por cima, pão achatado do lado.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Arroz com Açafrão e Cordeiro",
+     "cabeca": "Zahara",
+     "rende": "Rende 4 pratos. Leva uma hora e meia. Dificuldade 2 de 3.",
+     "rabiscos": [
+      "Pergunta de sempre, em toda cidade: &quot;O que se come aqui que não se come em nenhum outro lugar?&quot;"
+     ],
+     "mesa": [
+      "Teste de Paladar: reconhecer todas as especiarias, CD 13."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Doces de Pistache e Chá de Cardamomo",
+   "type": "text",
+   "sort": 1600000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>1 caneca de pistache moído e meia de farinha de amêndoa</li>\n<li>meia caneca de mel\n<small>Com mel de Lindvale fica melhor. Não contar pra ninguém de Zahara.</small></li>\n<li>2 colheres de pau de água de rosas e 1 de manteiga</li>\n<li>pétalas de rosa secas e pistache picado, pra enfeitar</li>\n<li>Chá: 2 canecas de água, 4 bagas de cardamomo amassadas, 2 colherzinhas de chá preto, mel e leite a gosto</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Esquenta o mel com a manteiga até derreter. Junta a água de rosas.</li>\n<li>Pistache e amêndoa, mexendo até a massa soltar da panela.</li>\n<li>Deixa amornar e enrola bolinhas com a mão untada.</li>\n<li>Passa no pistache picado e enfeita com uma pétala.</li>\n</ol>\n<h2>O chá</h2>\n<p>Ferve a água com o cardamomo, junta o chá, apaga o fogo e espera menos de uma canção. Coa e adoça.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Doces de Pistache e Chá de Cardamomo",
+     "cabeca": "Zahara",
+     "rende": "Rende 20 docinhos e um bule de chá. Leva meia hora. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Recusar o chá é falta de educação. Ainda bem: eu nunca recusaria."
+     ],
+     "mesa": [
+      "Doce é aposta nos debates de Gulzar. Ganhar e pagar em doce é ótima cena."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Fornax",
+   "type": "text",
+   "sort": 1700000,
+   "text": {
+    "content": "<h2>Onde</h2>\n<p>Ignis, a cidade do vulcão. Os Fornos, das cantinas de fábrica. E a tundra.</p>\n<h2>O que se come</h2>\n<p>Sopa de beterraba, pão de centeio, pastéis de carne e peixe defumado.</p>\n<h2>O que se bebe</h2>\n<p>Chá forte de samovar e aguardente de cereal.</p>\n<h2>Bom saber</h2>\n<p>Tem samovar em toda casa, e a visita recebe chá antes de qualquer pergunta. Aceita sempre: recusar é ofensa. <mark>Não falar mal do Ornn.</mark> Plantam centeio e beterraba. E nas festas tem muito beberrão.</p>\n<h2>Perguntar</h2>\n<p>&quot;O que comem nos trens?&quot; e &quot;Como se cozinha no calor do vulcão?&quot;</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mapa",
+     "titulo": "Fornax",
+     "cabeca": "Mapa da comida",
+     "rende": "O império gelado do vapor, dos trens e do samovar.",
+     "rabiscos": [
+      "Não dizer de onde eu sou. Não falar do Ornn. Tomar a sopa e agradecer. (A sopa é boa, inclusive.)"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Sopa de Beterraba",
+   "type": "text",
+   "sort": 1800000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>3 beterrabas raladas grosso</li>\n<li>um quarto de repolho fatiado</li>\n<li>2 batatas, 1 cenoura ralada e 1 cebola</li>\n<li>2 dentes de alho</li>\n<li>quase uma libra de carne com osso</li>\n<li>2 colheres de pau de massa de tomate e 2 de vinagre</li>\n<li>louro, endro, nata azeda e pão de centeio</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Cozinha a carne em duas jarras de água com louro, por uma hora. Tira, desfia e guarda o caldo.</li>\n<li>Refoga a cebola, a cenoura e a beterraba com a massa de tomate e o vinagre, duas canções e meia. O vinagre segura a cor.</li>\n<li>No caldo, batata e repolho, quatro canções.</li>\n<li>Junta o refogado, a carne e o alho. Mais duas canções e meia. Acerta o sal.</li>\n<li>Serve com uma colherada de nata azeda, endro e pão de centeio.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Sopa de Beterraba",
+     "cabeca": "Fornax",
+     "rende": "Rende 6 tigelas. Leva uma hora e meia. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Ralar beterraba deixa a mão de assassino. Lavar antes de ir na feira."
+     ],
+     "mesa": [
+      "Comida de cantina: comer junto com os operários dos Fornos ganha a confiança deles (CD 10)."
+     ],
+     "marcas": [
+      "dedo-vermelho"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Pastéis de Carne das Cantinas",
+   "type": "text",
+   "sort": 1900000,
+   "text": {
+    "content": "<h2>O que vai</h2>\n<ul>\n<li>Massa: 3 canecas de farinha, 1 caneca de leite morno, 1 ovo, 2 colheres de pau de manteiga derretida, 1 colherzinha de fermento de pão, 1 de açúcar e uma pitada de sal</li>\n<li>Recheio: quase uma libra de carne picada, 1 cebola, endro, sal e pimenta</li>\n<li>Chá de samovar: chá preto bem forte e água quente</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Mistura a massa, sova e deixa crescer por uma hora.</li>\n<li>Refoga a cebola, junta a carne e tempera com endro, sal e pimenta. Deixa esfriar.</li>\n<li><del>Dezesseis</del> <ins>Vinte</ins> bolinhas, menores. <small>Melhor pra vender na barraca: cabe na mão.</small>\nAbre, recheia e fecha em meia-lua.</li>\n<li>Pincela ovo e forno quente, cinco canções. Ou frita, como nas cantinas.</li>\n<li>Serve com chá de samovar: o chá forte fica no bule pequeno, e cada um dilui na água quente como gosta.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Pastéis de Carne das Cantinas",
+     "cabeca": "Fornax",
+     "rende": "Rende 16 pastéis. Leva duas horas. Dificuldade 2 de 3.",
+     "rabiscos": [
+      "Em Fornax, aceita o chá do samovar. Sempre."
+     ],
+     "mesa": [
+      "Comida de trem: embrulhado em papel serve de ração de viagem e de presente pra guarda de fronteira."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Queijo Fresco de Cabra",
+   "type": "text",
+   "sort": 2000000,
+   "text": {
+    "content": "<p>A receita da família. Lá em casa, é o primeiro prato pra quem chega.</p>\n<h2>O que vai</h2>\n<ul>\n<li>2 jarras de leite de cabra</li>\n<li>suco de 2 limões <del>(ou um quarto de caneca de vinagre)</del>\n<small>Vinagre deixa gosto. Limão sempre. A mãe tinha razão.</small></li>\n<li>1 colherzinha de sal</li>\n<li>ervas da montanha: tomilho, cebolinha, pimenta</li>\n<li>um pano limpo e fino</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Esquenta o leite até quase ferver, quando aparecem bolhinhas na beira. Apaga o fogo.</li>\n<li>Junta o limão e mexe devagar. Espera duas canções e meia: o leite coalha.</li>\n<li>Despeja no pano em cima da peneira e deixa escorrer.</li>\n<li>Sal e ervas. Amarra o pano e pendura por uma ou duas horas.</li>\n<li>Come fresco, com pão escuro e mel.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Queijo Fresco de Cabra",
+     "cabeca": "Casa Melin",
+     "rende": "Rende 1 queijinho. Leva o tempo de dez canções, mais duas horas escorrendo. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Cheiro de leite de cabra esquentando é cheiro de casa. Quase chorei na barraca. Foi a cebola."
+     ],
+     "mesa": [
+      "Gosto de casa: servir pra alguém do grupo num momento difícil é ótima cena."
+     ],
+     "desenho": [
+      "cabra"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Molho Ardido da Dona Ingrid",
+   "type": "text",
+   "sort": 2100000,
+   "text": {
+    "content": "<p>O de comer. A mãe põe em tudo. Tudo mesmo.</p>\n<h2>O que vai</h2>\n<ul>\n<li>6 pimentas vermelhas</li>\n<li>2 dentes de alho e meia cebola</li>\n<li>meia caneca de vinagre</li>\n<li>1 colher de pau de mel</li>\n<li>sal e um fio de azeite</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Cozinha as pimentas, o alho e a cebola no vinagre por duas canções e meia.</li>\n<li>Soca tudo no pilão com o mel, o sal e o azeite.</li>\n<li>Guarda num vidro limpo. Usa pouco. <mark>Pouco</mark> mesmo.</li>\n</ol>\n<p><small>Esfreguei o olho depois de socar as pimentas. LAVAR A MÃO. Lavar a mão.</small></p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "Molho Ardido da Dona Ingrid",
+     "cabeca": "Casa Melin",
+     "rende": "Rende 1 vidrinho. Leva o tempo de cinco canções. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "ESTE é o de comer. O das flechas fica no OUTRO pote. Com rótulo. Agora com rótulo."
+     ],
+     "mesa": [
+      "Não é veneno de jogo. O das flechas é o Shadowpoint (3º nível)."
+     ],
+     "desenho": [
+      "pimenta"
+     ],
+     "marcas": [
+      "dedo-vermelho"
+     ]
+    }
+   }
+  },
+  {
+   "name": "A Provinha",
+   "type": "text",
+   "sort": 2200000,
+   "text": {
+    "content": "<p>Provinha é pra provar. Só um pouquinho. A trouxa nunca chega cheia no fim do dia.</p>\n<h2>O que vai</h2>\n<ul>\n<li>fatias de pão de mel</li>\n<li>cubinhos de queijo de cabra</li>\n<li>nozes ou pinhões</li>\n<li>um fio de mel</li>\n<li>papel ou folha, pra embrulhar</li>\n</ul>\n<h2>Como faz</h2>\n<ol>\n<li>Corta o pão de mel em quadradinhos.</li>\n<li>Em cima de cada um, um cubo de queijo e uma noz.</li>\n<li>Um fio de mel e embrulha, um por pessoa.</li>\n<li>Distribui no café da manhã. Quem não comer na hora come no meio da briga.</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "receita",
+     "titulo": "A Provinha",
+     "cabeca": "Casa Melin",
+     "rende": "Petiscos de viagem pro grupo todo. Leva uma hora, de manhã, depois de uma boa noite de sono. Dificuldade 1 de 3.",
+     "rabiscos": [
+      "Um dia eu aprendo a fazer petisco de viagem de verdade. Aí a comida cura. Até lá, ela só deixa todo mundo mais feliz."
+     ],
+     "mesa": [
+      "1º nível: é a descrição da Inspiração de Bardo (&quot;Prova isso aqui!&quot;).",
+      "4º nível, talento Chef: depois do descanso longo, faz petiscos = bônus de proficiência. Comer é ação bônus e dá PV temporários = bônus de proficiência.",
+      "Descanso curto: quem come a comida dele recupera 1d8 PV a mais."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Coisas que Deram Errado",
+   "type": "text",
+   "sort": 2300000,
+   "text": {
+    "content": "<ul>\n<li><strong>Pão de mel com mel de pinho.</strong> Amargou. <del>Não repetir</del> <ins>NUNCA</ins> repetir.</li>\n<li><strong>Bolinhos de Ventara.</strong> Primeira vez: abri a tampa, murcharam. Segunda: sovei demais, massa de pedra. Terceira: perfeitos. Cinco colheres de pau.</li>\n<li><strong>Cogumelo da beira do rio</strong>, perto de casa. Provei. Dois dias sem sentir a língua. <mark>Não provar cogumelo de beira de rio.</mark></li>\n<li><strong>Queijo com vinagre de vinho.</strong> Ficou roxo. Gostoso, mas roxo.</li>\n<li><strong>Peixe de rio com o molho da mãe.</strong> O molho ganhou. O peixe sumiu.</li>\n<li><strong>Sopa de cevada sem sal</strong>, dia de pressa na taverna. O Haldor não falou nada. O silêncio do Haldor é pior.</li>\n<li><strong>Folhados no forno do Haldor.</strong> Ver a página dos folhados.</li>\n</ul>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "branco",
+     "titulo": "Coisas que Deram Errado",
+     "cabeca": "Pra não repetir",
+     "rabiscos": [
+      "Regra número dois em ação."
+     ],
+     "marcas": [
+      "dedo",
+      "rabisco"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Cardápio da Barraca do Haldor",
+   "type": "text",
+   "sort": 2400000,
+   "text": {
+    "content": "<p>Preço em cobre (pc) e prata (pp). 1 pp = 10 pc.</p>\n<ul>\n<li><p><strong>Pão de mel de Lindvale</strong>, <del>2 pc</del> <ins><mark>3 pc</mark></ins>. A fatia, com mel escorrendo.\nLeva mel, açúcar mascavo, manteiga, ovos, leite de cabra, farinha de trigo e de centeio, pó de chifre, canela, cravo e gengibre. Derrete o mel com o açúcar e a manteiga, junta os ovos e o leite, depois as farinhas e as especiarias. Forno brando por oito canções, mel por cima e um dia de descanso.</p>\n</li>\n<li><p><strong>Queijo de cabra dos Melin com pão escuro</strong>, <mark>3 pc</mark>. Direto da vila.\nLeva leite de cabra, limão, sal, ervas da montanha e pão escuro. O leite esquenta até quase ferver, o limão coalha, e a coalhada escorre num pano por uma ou duas horas. Come fresco, com o pão.</p>\n</li>\n<li><p><strong>Sopa de cevada com salsicha defumada</strong>, <mark>4 pc</mark>. A tigela. Esquenta até alma de pescador.\nLeva cevada, salsicha defumada, batata, cenoura, cebola, alho-poró, alho, caldo de carne, louro e tomilho. Doura a salsicha, refoga os legumes, cozinha a cevada no caldo por sete ou oito canções, e as batatas entram por mais cinco.</p>\n</li>\n</ul>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "cardapio",
+     "titulo": "Cardápio da Barraca do Haldor",
+     "cabeca": "Festival dos Cinco Tronos, Porto Sereno",
+     "rabiscos": [
+      "Se o Haldor perguntar, o Prato das Cinco Nações deu lucro. Se não perguntar, melhor nem comentar."
+     ],
+     "desenho": [
+      "colher"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Cardápio da Barraca do Haldor (continua)",
+   "type": "text",
+   "sort": 2500000,
+   "text": {
+    "content": "<ul>\n<li><p><strong>Bolinhos no vapor</strong>, <mark>3 pc</mark>. Três bolinhos. Receita de Ventara, aprendida com um viajante.\nA massa leva farinha, fermento de pão, açúcar, água morna e sal. O recheio leva carne de porco picada fininha, nabo ralado, cebolinha, gengibre, molho escuro de feijão e óleo de gergelim. Fecha torcendo as bordas e cozinha no vapor por quatro canções, sem abrir a tampa.</p>\n</li>\n<li><p><strong>Prato das Cinco Nações</strong>, <del>2 pp</del> <ins><mark>1 pp</mark></ins>. <small>Ninguém pagou 2.</small> Um pouco de cada nação. Experimental.</p>\n</li>\n<li><p><strong>Cerveja escura de Valdheim</strong>, <mark>4 pc</mark>. A caneca.</p>\n</li>\n<li><p><strong>Chá verde ou chá de cardamomo</strong>, <mark>1 pc</mark>. O copo. Chá de samovar sob encomenda.\nO verde é de Ventara e o de cardamomo, de Zahara.</p>\n</li>\n</ul>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "cardapio",
+     "titulo": "Cardápio da Barraca do Haldor (continua)",
+     "cabeca": "Festival dos Cinco Tronos, Porto Sereno",
+     "desenho": [
+      "tacho"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Almoço da Guilda",
+   "type": "text",
+   "sort": 2600000,
+   "text": {
+    "content": "<p>Tudo de Valdheim. Típico, da taberna do Haldor ou <mark>AUTORAL</mark>.</p>\n<h2>Pra abrir a mesa</h2>\n<ul>\n<li><strong>Pão escuro com queijo de cabra dos Melin.</strong> Típico. Fatia grossa com queijo fresco e macio. Pão escuro, queijo de cabra.</li>\n<li><strong>Pão Escuro da Mina.</strong> <strong>AUTORAL.</strong> Pesado, casca dura, cheiro de cominho. Centeio, trigo, mel, cominho, sal, massa velha.</li>\n</ul>\n<h2>Pratos quentes</h2>\n<ul>\n<li><strong>Sopa de cevada com salsicha.</strong> Taberna do Haldor. Grossa, esquenta a alma. Cevada, salsicha defumada, batata, cenoura, cebola, alho-poró, alho, caldo, louro, tomilho.</li>\n<li><strong>Salsicha na Cerveja Escura.</strong> <strong>AUTORAL.</strong> Dourada, em molho escuro e doce. Salsicha, cebola, manteiga, cerveja escura, mel, louro.</li>\n</ul>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "cardapio",
+     "titulo": "Almoço da Guilda",
+     "cabeca": "Festival dos Cinco Tronos, Porto Sereno. Para 50 bocas.",
+     "rabiscos": [
+      "Pratinho de pão e leite para os Kobbels antes de servir. Sempre."
+     ],
+     "mesa": [
+      "Cozinhar para a mesa toda: utensílios de cozinheiro, CD 13.",
+      "Julgamento dos Jurados: apresentar cada prato com nome, origem e uma história."
+     ],
+     "desenho": [
+      "trigo"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Almoço da Guilda (continua)",
+   "type": "text",
+   "sort": 2700000,
+   "text": {
+    "content": "<h2>Mais um quente</h2>\n<ul>\n<li><strong>Batatas com Manteiga e Queijo de Cabra.</strong> <mark>AUTORAL.</mark> Amassadas de leve, com casca e ervas. Batata, manteiga, queijo de cabra, cebolinha, salsa.</li>\n</ul>\n<h2>Pra fechar</h2>\n<ul>\n<li><strong>Pão de mel de Lindvale.</strong> Taberna do Haldor. Macio, com mel escorrendo. Mel, açúcar mascavo, manteiga, ovos, leite de cabra, trigo, centeio, canela, cravo, gengibre.</li>\n</ul>\n<h2>Pra beber</h2>\n<ul>\n<li>Cerveja escura.</li>\n<li>Aguardente de pinho, um dedo de copo, para quem fechar negócio.</li>\n</ul>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "cardapio",
+     "titulo": "Almoço da Guilda (continua)",
+     "cabeca": "Festival dos Cinco Tronos, Porto Sereno. Para 50 bocas.",
+     "rabiscos": [
+      "A mãe faz o pão de mel melhor que o meu. Não conta pro Haldor."
+     ],
+     "desenho": [
+      "cabra"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Cozinha de Arena",
+   "type": "text",
+   "sort": 2800000,
+   "text": {
+    "content": "<p>Na guilda de cozinheiros de Lindvale, aprendiz só vira cozinheiro depois de passar por oito provas. Eu passei por todas. Algumas mais de uma vez.</p>\n<p>Anoto aqui pra não esquecer, e porque toda cozinha nova que eu encontro é uma arena.</p>\n<ol>\n<li>Tudo no Lugar</li>\n<li>Caixa Misteriosa</li>\n<li>Prova de Pressão</li>\n<li>Prova em Equipe</li>\n<li>Teste de Paladar</li>\n<li>Prato de Assinatura</li>\n<li>Julgamento dos Jurados</li>\n<li>Eliminação</li>\n</ol>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Cozinha de Arena",
+     "cabeca": "As oito técnicas",
+     "mesa": [
+      "CD 10: comida simples.",
+      "CD 13: prato regional bem feito.",
+      "CD 15: sem os ingredientes certos ou com pressa.",
+      "CD 18: obra-prima."
+     ],
+     "desenho": [
+      "tacho"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Tudo no Lugar",
+   "type": "text",
+   "sort": 2900000,
+   "text": {
+    "content": "<blockquote>\n<p>Faca na esquerda, tacho na direita. Ninguém toca na minha bancada.</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Antes de cozinhar com calma: numa parada, numa cozinha emprestada, na barraca.</p>\n<h2>Como faz</h2>\n<p>Gasto um tempinho arrumando. Faca, tacho, colher, cada coisa no seu canto, e eu sei de cor onde está cada uma. Depois é só cozinhar, sem procurar nada.</p>\n<h2>Se der errado</h2>\n<p>Se alguém me interrompe no meio, bagunça tudo e eu começo do zero.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Tudo no Lugar",
+     "cabeca": "Técnica 1 de 8",
+     "mesa": [
+      "Sem rolagem. Uns 10 min organizando: pedir vantagem no próximo teste de cozinha.",
+      "Interrompido: perde a vantagem.",
+      "Descrever o que ele arruma e onde."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Caixa Misteriosa",
+   "type": "text",
+   "sort": 3000000,
+   "text": {
+    "content": "<blockquote>\n<p>Raiz amarga, cogumelo roxo e... isso é uma perna? Dá um ensopado.</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Quando só tem três coisas à mão. Ou o bicho que a gente acabou de derrubar.</p>\n<h2>Como faz</h2>\n<p>Primeiro descubro se dá pra comer. Depois cozinho. Se ficar bom, o prato ganha nome e vem pro caderno.</p>\n<h2>Se der errado</h2>\n<p>Eu provo primeiro. Sempre. Às vezes isso é um problema.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Caixa Misteriosa",
+     "cabeca": "Técnica 2 de 8",
+     "rabiscos": [
+      "Cogumelo roxo do sonho: NÃO é ingrediente. Não importa o que o sonho diga."
+     ],
+     "mesa": [
+      "O mestre diz 3 ingredientes (ou o monstro).",
+      "Natureza ou herbalismo: dá pra comer? Depois utensílios de cozinheiro, CD 13.",
+      "Falhou por 5 ou mais: TR de CON CD 10 ou envenenado por 1 hora."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Prova de Pressão",
+   "type": "text",
+   "sort": 3100000,
+   "text": {
+    "content": "<blockquote>\n<p>Saindo! Mesa três, ensopado! Quem pediu sem cebola?!</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Barraca lotada, jantar antes de alguém chegar, panela no fogo no meio de uma conversa tensa.</p>\n<h2>Como faz</h2>\n<p>Respiro, cantarolo mais rápido e não paro de mexer. Se der conta, cliente feliz e moeda na caixa.</p>\n<h2>Se der errado</h2>\n<p>Alguma coisa queima. Alguém reclama. Sempre tem alguém que reclama.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Prova de Pressão",
+     "cabeca": "Técnica 3 de 8",
+     "mesa": [
+      "Utensílios de cozinheiro, CD 15.",
+      "O mestre pode contar 1 minuto real pra descrever o prato."
+     ],
+     "marcas": [
+      "queimado"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Prova em Equipe",
+   "type": "text",
+   "sort": 3200000,
+   "text": {
+    "content": "<blockquote>\n<p>Você descasca. Você acende o fogo. E você... só não encosta em nada.</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Quando todo mundo vai comer e tem tempo de ajudar.</p>\n<h2>Como faz</h2>\n<p>Eu divido as tarefas. Cada um ganha uma, de preferência uma engraçada. Panela com muita mão fica mais gostosa, se as mãos obedecerem.</p>\n<h2>Se der errado</h2>\n<p>Se um ajudante faz besteira grande, o desastre vira história de fogueira.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Prova em Equipe",
+     "cabeca": "Técnica 4 de 8",
+     "mesa": [
+      "Cada aliado usa a ação Ajudar: vantagem pro Tobi.",
+      "Ajudante falhou feio: o mestre narra o desastre."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Teste de Paladar",
+   "type": "text",
+   "sort": 3300000,
+   "text": {
+    "content": "<blockquote>\n<p>Cardamomo... mel... e uma coisa que não devia estar aqui.</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Pra descobrir o que tem no prato, de onde ele vem, ou se tem veneno.</p>\n<h2>Como faz</h2>\n<p>Cheiro, provo um pouquinho e deixo na ponta da língua. Serve até pra descobrir quem anda mexendo na comida dos outros.</p>\n<h2>Se der errado</h2>\n<p>Se tinha veneno, eu já provei. É o meu defeito: confio demais no que acho que sei.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Teste de Paladar",
+     "cabeca": "Técnica 5 de 8",
+     "mesa": [
+      "Kit de herbalismo (+3) ou Natureza (+1).",
+      "A partir do 3º nível: kit de envenenador."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Prato de Assinatura",
+   "type": "text",
+   "sort": 3400000,
+   "text": {
+    "content": "<blockquote>\n<p>Pão de mel de Lindvale, com o queijo de cabra da minha família. Prova.</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Pra impressionar um anfitrião, pedir um favor ou fazer as pazes com alguém.</p>\n<h2>Como faz</h2>\n<p>Pão de mel com o queijo lá de casa. Capricho no preparo e mais ainda na hora de entregar.</p>\n<h2>Se der errado</h2>\n<p>Prato frio, conversa fria.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Prato de Assinatura",
+     "cabeca": "Técnica 6 de 8",
+     "mesa": [
+      "Utensílios de cozinheiro pra preparar (CD 13). Carisma (+3) pra apresentar.",
+      "O mestre decide o efeito. Se aprovar: vantagem na próxima conversa com essa pessoa."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Julgamento dos Jurados",
+   "type": "text",
+   "sort": 3500000,
+   "text": {
+    "content": "<blockquote>\n<p>Esse prato vem das montanhas. Minha mãe fazia no primeiro dia de neve.</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Quando alguém prova a minha comida: um nobre, um rival, um cliente chato.</p>\n<h2>Como faz</h2>\n<p>Apresento o prato: o nome, de onde vem e uma história curta. Prato que conta história ganha ponto.</p>\n<h2>Se der errado</h2>\n<p>Jurado exigente manda refazer. Aí vira Prova de Pressão.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Julgamento dos Jurados",
+     "cabeca": "Técnica 7 de 8",
+     "mesa": [
+      "Uma rolagem de utensílios de cozinheiro.",
+      "O resto é interpretação: o mestre faz os jurados."
+     ]
+    }
+   }
+  },
+  {
+   "name": "Eliminação",
+   "type": "text",
+   "sort": 3600000,
+   "text": {
+    "content": "<blockquote>\n<p>...tá ótimo. Tá ótimo. Alguém tem água?</p>\n</blockquote>\n<h2>Quando</h2>\n<p>Quando tudo deu errado e o prato ficou intragável.</p>\n<h2>Como faz</h2>\n<p>Regra da casa: o cozinheiro come o próprio fracasso. Eu como, faço careta e escrevo &quot;nunca mais&quot; no caderno.</p>\n<h2>Se der errado</h2>\n<p>Às vezes, comendo, descubro uma coisa que não devia.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "tecnica",
+     "titulo": "Eliminação",
+     "cabeca": "Técnica 8 de 8",
+     "mesa": [
+      "Sem rolagem. Regra da casa."
+     ],
+     "marcas": [
+      "dedo"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Véspera do Festival",
+   "type": "text",
+   "sort": 3700000,
+   "text": {
+    "content": "<p>Chegamos no Porto Sereno com a carroça rangendo e o tacho de cobre batendo na lateral a viagem inteira. O Haldor diz que é música. Eu digo que é a minha música, e ele que trate de pagar.</p>\n<p>O cheiro aqui é de tudo ao mesmo tempo: açafrão de Belmare, chá de cardamomo de Zahara, peixe defumado de Fornax. Perguntei pra três pessoas qual é a comida típica daqui. Cada uma me deu uma resposta diferente. Acho que é essa a comida daqui: a de todo mundo.</p>\n<p>Amanhã a barraca abre. Sopa de cevada com salsicha defumada, pão escuro e o pão de mel. Se alguém de Lindvale passar, vai sentir o cheiro de casa.</p>\n<p>Me peguei de novo cantarolando aquela melodia enquanto mexia a sopa. Não sei de onde ela veio. A mãe não conhece, o Haldor não conhece. Ela só aparece quando eu tô com a colher na mão.</p>\n<p>Agora dormir. Ou tentar.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "diario",
+     "titulo": "Véspera do Festival",
+     "cabeca": "Porto Sereno, véspera do Festival dos Cinco Tronos",
+     "rabiscos": [
+      "Cogumelo roxo do sonho: NÃO é ingrediente."
+     ],
+     "mesa": [
+      "Página de amostra. Trocar pelo resumo de verdade depois da sessão 1."
+     ],
+     "desenho": [
+      "cabra"
+     ]
+    }
+   }
+  },
+  {
+   "name": "branco-1",
+   "type": "text",
+   "sort": 3800000,
+   "text": {
+    "content": "",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "branco",
+     "titulo": ""
+    }
+   }
+  },
+  {
+   "name": "branco-2",
+   "type": "text",
+   "sort": 3900000,
+   "text": {
+    "content": "",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "branco",
+     "titulo": ""
+    }
+   }
+  },
+  {
+   "name": "Notas para a Mesa",
+   "type": "text",
+   "sort": 4000000,
+   "text": {
+    "content": "<h2>Dificuldade (CD)</h2>\n<p>10 comida simples · 13 prato regional bem feito · 15 sem os ingredientes certos ou com pressa · 18 obra-prima</p>\n<h2>Técnicas</h2>\n<table>\n<thead>\n<tr>\n<th>Técnica</th>\n<th>Rolagem</th>\n<th>Efeito</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Tudo no Lugar</td>\n<td>nenhuma (10 min)</td>\n<td>vantagem no próximo teste de cozinha</td>\n</tr>\n<tr>\n<td>Caixa Misteriosa</td>\n<td>Natureza/herbalismo, depois utensílios CD 13</td>\n<td>falhou por 5+: CON CD 10 ou envenenado 1 h</td>\n</tr>\n<tr>\n<td>Prova de Pressão</td>\n<td>utensílios CD 15</td>\n<td>errou: queima, alguém reclama</td>\n</tr>\n<tr>\n<td>Prova em Equipe</td>\n<td>aliados usam Ajudar</td>\n<td>vantagem</td>\n</tr>\n<tr>\n<td>Teste de Paladar</td>\n<td>herbalismo +3 ou Natureza +1</td>\n<td>ingrediente, origem ou veneno</td>\n</tr>\n<tr>\n<td>Prato de Assinatura</td>\n<td>utensílios CD 13 + CAR +3</td>\n<td>vantagem na próxima conversa (mestre aprova)</td>\n</tr>\n<tr>\n<td>Julgamento dos Jurados</td>\n<td>utensílios</td>\n<td>interpretação; errou: Prova de Pressão</td>\n</tr>\n<tr>\n<td>Eliminação</td>\n<td>nenhuma</td>\n<td>come o fracasso</td>\n</tr>\n</tbody></table>\n<h2>Comida nas regras</h2>\n<ul>\n<li>Inspiração de Bardo: a Provinha (&quot;Prova isso aqui!&quot;).</li>\n<li>4º nível, Chef: petiscos após descanso longo = bônus de proficiência; comer é ação bônus e dá PV temporários = bônus de proficiência. Descanso curto: +1d8 PV pra quem comer a comida dele.</li>\n</ul>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mesa",
+     "titulo": "Notas para a Mesa",
+     "cabeca": "Lembretes do jogador"
+    }
+   }
+  },
+  {
+   "name": "Ficha Rápida",
+   "type": "text",
+   "sort": 4100000,
+   "text": {
+    "content": "<h2>Números</h2>\n<p>PV 10 · CA 14 · Iniciativa +3 · Proficiência +2</p>\n<p>FOR 8 (-1) · DES 16 (+3) · CON 14 (+2) · INT 8 (-1) · SAB 12 (+1) · CAR 16 (+3)</p>\n<h2>Arco</h2>\n<p>Acerto +7 (DES +3, proficiência +2, Arquearia +2), se tiver proficiência com o arco. Dano: dado da arma +3. Atirador Aguçado: -5 no acerto, +10 no dano.</p>\n<h2>Perícias</h2>\n<p>Furtividade +5 · Percepção +3 · Sobrevivência +3 · Intuição +3 · Medicina +3 · Natureza +1</p>\n<h2>Ferramentas</h2>\n<p>Utensílios de cozinheiro, kit de herbalismo, tambor (tacho de cobre e colher de pau), flauta de pã, alaúde. 3º nível: kit de envenenador.</p>\n<h2>Escolhas</h2>\n<p>Atirador Aguçado · Arquearia · Membro de Guilda (cozinheiros de Lindvale) · 3º nível: foco Shadowpoint (venenos nas flechas) · 4º nível: talento Chef</p>\n<h2>Inspiração de Bardo</h2>\n<p>No 5e básico: d6, usos = modificador de CAR (3) por descanso longo. Conferir se o Compêndio FFXIV muda isso.</p>\n",
+    "format": 1
+   },
+   "flags": {
+    "cadernos-de-couro": {
+     "tipo": "mesa",
+     "titulo": "Ficha Rápida",
+     "cabeca": "Bardo (Gridanian Bard), nível 1"
+    }
+   }
+  }
+ ]
+}
